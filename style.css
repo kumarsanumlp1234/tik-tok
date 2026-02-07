@@ -1,0 +1,82 @@
+#messege {
+  display: flex;                 /* 👈 REQUIRED */
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+#newgame{
+      background-color: black;
+    color: aliceblue;
+    padding: 10px 20px;
+    border-radius: 1.2vmin;
+}
+
+
+ body{
+    text-align: center;
+    background-color: rgb(67, 185, 185);
+
+    
+    
+        
+    height: 100vh;
+}
+  
+
+h1{
+    margin-top: 20px;
+
+
+}
+.container{
+    height: 70vh;
+     
+
+    margin-top:40px;
+   
+     
+    
+}
+
+.game {
+  height: 60vmin;
+  width: 60vmin;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  gap: 1.2vmin;
+  margin: 0 auto;
+}
+
+ 
+
+
+
+.sanu{
+    height: 18vmin;
+    width:18vmin;
+    border-radius: 20px;
+    box-shadow:15px 15px 50px rgba(0, 0, 0, 0.3) ;
+    font-size: 8vmin;
+    display:flex;
+    justify-content:  center;;
+    color:firebrick;
+    text-align: center;
+    line-height: 18vmin;
+    cursor:pointer ;
+    background-color: white;   
+
+
+}
+#reset{
+    background-color: black;
+    color: aliceblue;
+    padding: 10px 20px;
+    border-radius: 1.2vmin;
+}
+
+.hide{
+    display:none;
+}
